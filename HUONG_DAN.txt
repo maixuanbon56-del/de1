@@ -1,0 +1,30 @@
+HƯỚNG DẪN ĐƯA LÊN WEB (NETLIFY DROP)
+====================================
+
+Gói này là bản web độc lập của "Luyện tập JPT Đề 1" (200 câu, có sẵn
+audio nghe + ảnh slide). Chỉ cần đưa lên Netlify là có link để mở trên
+mọi thiết bị, không cần cài thêm gì.
+
+CÁCH LÀM:
+1. Giải nén file luyen-tap-jpt-de-1.zip (nếu chưa giải nén).
+   Bên trong có: index.html, thư mục assets/ và file hướng dẫn này.
+   (Thả nguyên file zip lên Netlify Drop cũng được, không cần giải nén.)
+
+2. Mở trình duyệt, vào: https://app.netlify.com/drop
+   Đăng nhập bằng tài khoản Netlify của bạn (miễn phí).
+
+3. Kéo thả THƯ MỤC đã giải nén (hoặc file zip) vào ô "Drag and drop"
+   trên trang đó rồi thả ra. Chờ vài giây để tải lên.
+
+4. Netlify sẽ cho một đường link dạng https://ten-ngau-nhien.netlify.app
+   Mở link đó là học được ngay. Hãy "claim" (nhận) trang về tài khoản
+   của bạn theo nút Netlify hiện ra, để link tồn tại lâu dài.
+
+LƯU Ý:
+- Tiến độ làm bài (câu đã làm, đúng/sai, điểm từng Part) được lưu ngay
+  trong trình duyệt của thiết bị đang học (localStorage). Đổi thiết bị
+  hoặc xóa dữ liệu trình duyệt thì tiến độ sẽ tính lại từ đầu.
+- Trang chạy hoàn toàn offline sau khi tải xong (trừ các nút xem video
+  YouTube thì cần mạng).
+- Muốn cập nhật nội dung: chỉ cần kéo thả lại thư mục mới đè lên trang
+  cũ trong mục Deploys của Netlify.
