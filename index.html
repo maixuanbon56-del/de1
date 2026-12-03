@@ -196,7 +196,7 @@ function cardHTML(q) {
   } else {
     if (q.jpHtml) h += '<div class="stem">' + q.jpHtml + '</div>';
     else if (q.stem) h += '<div class="stem">' + esc(q.stem) + '</div>';
-    if (q.vi) h += '<div class="qvi">' + esc(q.vi) + '</div>';
+    if (answered && q.vi) h += '<div class="qvi">' + esc(q.vi) + '</div>';
   }
   // options
   h += '<div class="opts">';
